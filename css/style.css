@@ -1,0 +1,173 @@
+/* Base Dark Page Theme */
+body {
+  background-color: #090a0c;
+  color: #f8f9fa;
+}
+
+/* Navbar (Bootstrap v6) */
+.custom-navbar {
+  background-color: #090a0c;
+  padding-top: 0.55rem;
+  padding-bottom: 0.55rem;
+}
+
+.custom-navbar .navbar-brand {
+  font-size: 1.05rem;
+  color: #ffffff;
+}
+
+.custom-navbar .nav-link {
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.72);
+  padding-inline: 0.75rem;
+}
+
+.custom-navbar .nav-link.active,
+.custom-navbar .nav-link:hover {
+  color: #ffffff;
+}
+
+@media (min-width: 992px) {
+  .custom-navbar .drawer {
+    margin-left: auto;
+  }
+}
+
+/* Hero Carousel  */
+.hero-carousel {
+  position: relative;
+}
+
+.hero-carousel .carousel-inner {
+  scrollbar-width: none;
+}
+
+.hero-carousel .carousel-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.hero-carousel .carousel-item {
+  height: 520px;
+  position: relative;
+}
+
+.hero-carousel .hero-img {
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(0.88);
+}
+
+/* Centered Slide Caption */
+.hero-carousel .hero-caption {
+  position: absolute;
+  top: 50%;
+  bottom: auto;
+  left: 50%;
+  right: auto;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 650px;
+  padding: 0;
+  text-align: center;
+}
+
+.hero-carousel .hero-caption h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.65rem;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.hero-carousel .hero-caption p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+  margin-bottom: 1rem;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+}
+
+.hero-carousel .hero-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+/* Bottom (Left) & Indicators (Right) */
+.hero-carousel .hero-controls-bar {
+  position: absolute;
+  bottom: 12px;
+  left: 14px;
+  right: 16px;
+  z-index: 5;
+}
+
+.hero-carousel .hero-controls-bar .btn-icon {
+  background-color: rgba(58, 63, 72, 0.85);
+  color: rgba(255, 255, 255, 0.85);
+  border-radius: 6px;
+}
+
+.hero-carousel .hero-controls-bar .btn-icon:hover {
+  background-color: rgba(78, 84, 96, 0.95);
+  color: #ffffff;
+}
+
+.hero-carousel .hero-controls-bar .carousel-indicators {
+  position: static;
+  margin: 0;
+  align-items: center;
+  gap: 5px;
+}
+
+.hero-carousel .carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.55);
+  border: 1px solid #000000;
+  box-shadow: 0 0 2px rgba(255, 255, 255, 0.5);
+  opacity: 1;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: width 0.3s ease, background-color 0.3s ease, border-radius 0.3s ease;
+}
+
+.hero-carousel .carousel-indicators .active {
+  width: 26px;
+  height: 10px;
+  border-radius: 10px;
+  background-color: #000000;
+  border-color: #000000;
+  box-shadow: 0 0 3px rgba(255, 255, 255, 0.65);
+}
+
+/* Cards Section */
+.custom-card {
+  background-color: #06080b;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.custom-card .card-img-top {
+  height: 215px;
+  object-fit: cover;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767.98px) {
+  .hero-carousel .carousel-item {
+    height: 400px;
+  }
+
+  .hero-carousel .hero-caption h2 {
+    font-size: 1.5rem;
+  }
+
+  .hero-carousel .hero-caption p {
+    font-size: 0.85rem;
+  }
+}
